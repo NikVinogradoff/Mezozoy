@@ -1,4 +1,51 @@
 {% extends "base.html" %}
 {% block content %}
-<h1>Мезозой!</h1>
+<div class="container mt-5">
+    <div class="row">
+        <figure class="blockquote text-center mb-3">
+            <blockquote>
+                <h1 class="mb-3">Мезозой</h1>
+            </blockquote>
+            <h5 class="mb-3">251,9–66,0 млн лет назад</h5>
+            <figcaption class="blockquote-footer mt-3">
+                в биологическом плане известна как «эра средней жизни» или «эра рептилий», ознаменованная господством голосеменных растений, гигантских пресмыкающихся и появлением первых птиц, млекопитающих и цветковых растений.
+            </figcaption>
+        </figure>
+    </div>
+    <div class="row mt-4">
+        <div class="col ms-2">
+            <a href="/trias" class="card text-decoration-none card-hover" style="max-width: 400px;">
+                <img src="{{ url_for('static', filename='periods/trias.jpg') }}" class="card-img-top" alt="Триас">
+                <div class="card-body">
+                    <h4 class="card-title">Триасовый период</h4>
+                    <h6>(около 251,9–201,4 млн лет назад)</h6>
+                    <p class="card-text">Эпоха восстановления жизни после Великого пермского вымирания и зарождения современных групп животных, включая рептилий и млекопитающих.</p>
+                    <p class="card-text">В течение этих 50 миллионов лет единый суперконтинент Пангея с его жарким и засушливым климатом определил направление эволюции: на суше начали доминировать рептилии, а в океанах обновилась морская фауна.</p>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="/yur" class="card text-decoration-none card-hover" style="max-width: 400px;">
+                <img src="{{ url_for('static', filename='periods/yur.jpg') }}" class="card-img-top" alt="Триас">
+                <div class="card-body">
+                    <h4 class="card-title">Юрский период</h4>
+                    <h6>(около 201,4–143,1/145 млн лет назад)</h6>
+                    <p class="card-text">Эпоха расцвета пресмыкающихся, формирования первых птиц и доминирования голосеменных растений в условиях тёплого и влажного климата.</p>
+                    <p class="card-text">В это время суперконтинент Пангея начал раскалываться на Лавразию и Гондвану, что привело к появлению новых морей, смягчению климата и взрывному росту биоразнообразия во всех средах обитания.</p>
+                </div>
+            </a>
+        </div>
+        <div class="col">
+            <a href="/mel" class="card text-decoration-none card-hover" style="max-width: 400px;">
+                <img src="{{ url_for('static', filename='periods/mel.jpg') }}" class="card-img-top" alt="Триас">
+                <div class="card-body">
+                    <h4 class="card-title">Меловой период</h4>
+                    <h6>(около 143,1/145–66,0 млн лет назад)</h6>
+                    <p class="card-text">Заключительный этап мезозойской эры, ставший временем расцвета цветковых растений, сложнейших наземных экосистем и финального триумфа рептилий перед их массовым вымиранием.</p>
+                    <p class="card-text">Этот период характеризуется коэволюцией растений и насекомых, появлением современных групп млекопитающих и птиц, а также жесткой конкуренцией в океанах.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
 {% endblock %}

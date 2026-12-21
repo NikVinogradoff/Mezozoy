@@ -1,0 +1,9 @@
+figure {
+  border: 1px solid #aaaaaa;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.card-hover:hover {
+  border-color: #888888;
+}

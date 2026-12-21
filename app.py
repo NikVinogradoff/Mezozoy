@@ -1,5 +1,5 @@
-from flask import Flask, render_template, request, url_for
-from werkzeug.utils import redirect, secure_filename
+from flask import Flask, render_template, url_for
+from werkzeug.utils import redirect
 
 app = Flask(__name__)
 
@@ -12,6 +12,21 @@ def main():
 @app.route("/mezozoy")
 def mezozoy():
     return render_template("main.html", title="Мезозой")
+
+
+@app.route("/trias")
+def trias():
+    return "trias"
+
+
+@app.route("/yur")
+def yur():
+    return "yur"
+
+
+@app.route("/mel")
+def mel():
+    return "mel"
 
 
 if __name__ == "__main__":
