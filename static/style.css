@@ -1,7 +1,12 @@
+body {
+  background-color: #eaeaea
+}
+
 figure {
   border: 1px solid #aaaaaa;
   border-radius: 16px;
   padding: 16px;
+  background-color: #ffffff
 }
 
 .card-hover:hover {

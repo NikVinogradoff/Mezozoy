@@ -16,17 +16,17 @@ def mezozoy():
 
 @app.route("/trias")
 def trias():
-    return "trias"
+    return render_template("trias.html", title="Триасовый")
 
 
 @app.route("/yur")
 def yur():
-    return "yur"
+    return render_template("yur.html", title="Юрский")
 
 
 @app.route("/mel")
 def mel():
-    return "mel"
+    return render_template("mel.html", title="Меловой")
 
 
 if __name__ == "__main__":
